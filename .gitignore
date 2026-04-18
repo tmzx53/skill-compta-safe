@@ -1,0 +1,24 @@
+# Données réelles (ne jamais commit)
+company.json
+copros.json
+copros/
+data/transactions/
+data/invoices/*.json
+!data/invoices/_template.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
